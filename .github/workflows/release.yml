@@ -53,4 +53,4 @@ jobs:
           releaseBody: "Auto-generated release."
           releaseDraft: true
           prerelease: false
-          includeUpdaterJson: true
+          uploadUpdaterJson: true
